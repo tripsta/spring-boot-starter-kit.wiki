@@ -25,14 +25,14 @@ Java VisualVM may be accessed by executing `jvisualvm` in a terminal.
 ## VisualVM
 VisualVM, among other, provides the following functionality (accessed by the synonymous tab):
 
-### Overview
+* **Overview**
 Generic information such as the PID, the Java version being used, the main class, the host, the JVM arguments, the system properties and more is provided.
 
-### Monitor
+* **Monitor**
 Graphs visualiing CPU usage, GC activity, Heap space used, loaded classes and threads are provided.
 
-### Threads
+* **Threads**
 All the running threads are visualized in a view which provides their name, their state (e.g. `Running, Sleeping` etc) and the over time they are live.
 
-### Sampler
+* **Sampler**
 The functionality for sampling live CPU and memory stats is exposed. 
