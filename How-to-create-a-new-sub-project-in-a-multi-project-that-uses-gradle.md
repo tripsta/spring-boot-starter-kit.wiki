@@ -16,4 +16,4 @@
   - add `include 'foo'`
 - In the sub-projects' `build.gradle` dependencies:
   - Add `compile project(':dto')` if the project is used in this sub-project
-- REfresh IDE's gradle project
+- Refresh IDE's gradle project
