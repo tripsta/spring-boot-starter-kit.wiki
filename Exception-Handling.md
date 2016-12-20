@@ -27,7 +27,9 @@ When a client tries to communicate with a seesion id not yet known to the applic
 
 # NOTE:
 The controller should not catch any exceptions, as there is a controller advisor that handles them.
-below is the list of the exceptions currently managed, and the response to expect (Exception - Type - HttpStatus):
+below is the list of the exceptions currently managed, and the response to expect 
+(Exception - Type - HttpStatus):
+
 HttpMessageNotReadableException - BIZ_RULE - 400
 HttpRequestMethodNotSupportedException - NO_IMPL - 400
 RollbackException.class - APPLICATION_ERROR - 500
