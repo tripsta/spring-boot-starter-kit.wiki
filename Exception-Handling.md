@@ -30,13 +30,13 @@ The controller should not catch any exceptions, as there is a controller advisor
 below is the list of the exceptions currently managed, and the response to expect 
 (Exception - Type - HttpStatus):
 
-HttpMessageNotReadableException - BIZ_RULE - 400
-HttpRequestMethodNotSupportedException - NO_IMPL - 400
-RollbackException.class - APPLICATION_ERROR - 500
-NoSessionIdException - ADVISORY - 400
-SessionNotFoundException - ADVISORY - 400
-InvalidSessionException - ADVISORY - 400
-ResourceNotFoundException - ADVISORY - 404
-MethodArgumentNotValidException - FIELD_VALIDATION - 400
-GenericException - APPLICATION_ERROR - 500
-Exception - UNKNOWN - 500
+* HttpMessageNotReadableException - BIZ_RULE - 400
+* HttpRequestMethodNotSupportedException - NO_IMPL - 400
+* RollbackException.class - APPLICATION_ERROR - 500
+* NoSessionIdException - ADVISORY - 400
+* SessionNotFoundException - ADVISORY - 400
+* InvalidSessionException - ADVISORY - 400
+* ResourceNotFoundException - ADVISORY - 404
+* MethodArgumentNotValidException - FIELD_VALIDATION - 400
+* GenericException - APPLICATION_ERROR - 500
+* Exception - UNKNOWN - 500
