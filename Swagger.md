@@ -9,8 +9,8 @@ Currently, anyone can access it. This is left intentionally like this. In case i
 
 # Available endpoints
 
-* /swagger-ui.html
-* /v2/api-docs
-* /swagger-resources/configuration/ui
-* /swagger-resources/configuration/security
-* /swagger-resources
+* `/swagger-ui.html`
+* `/v2/api-docs`
+* `/swagger-resources/configuration/ui`
+* `/swagger-resources/configuration/security`
+* `/swagger-resources`
